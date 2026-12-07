@@ -24,7 +24,7 @@
         "cypress": "^16.5.0",
         "prettier-es5": "^0.0.4",
         "typescript": "^7.0.2",
-        "vite": "^8.4.0"
+        "vite": "^8.4.1"
     },
     "allowScripts": {
         "cypress@16.2.1": true
